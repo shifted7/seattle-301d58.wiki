@@ -1,0 +1,22 @@
+# Reading 2: jQuery, Events, and The DOM
+## Javascript and jQuery (pp 293-301, 306-331, 354-357)
+- What is jQuery?
+  - Javascript file allows manipulation of html elements
+  - Better than using the DOM directly: simple syntax, more methods, easy access to properties, cross-browser compatibility, and better event handling.
+- A Basic jQuery Example
+  - `<script src="js/jquery-1.11.0.js"><script>
+- jQuery functionality:
+  - Selection can select one element or multiple (creates array of elements)
+  - methods that can both get and set data: .html, .text, etc
+  - stores references to the corresponding nodes (not copies)
+  - Can store references in variables (better)
+  - Implicit iteration - will perform function on all selected elements
+    - Can use .each to get information from each element
+  - Can chain methods with simply appending their dot notation to the element one after the other
+    - Methods that update can be chained. Methods that retrieve info cannot.
+  - Use the .ready() method to run jQuery as soon as DOM is loaded.
+    - Can also use .on()/.load() for older browsers
+  - Can update element content with .html(), .text(), .replaceWith(), .remove()
+  - Can insert elements with .before(), .after(), .prepend(), .append()
+    - before and after are outside tags
+    - prepend and append are inside selected element tags

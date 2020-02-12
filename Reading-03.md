@@ -1,0 +1,27 @@
+# Reading 3
+## Learn Handlebars in 10 Minutes
+- Popular templating engine that is powerful, easy to use, and has a large community
+- Add to project by either downloading and linking in file or linking to CDN
+  - `<script src="handlebars-v2.0.0.js"></script>`
+  - `<script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/2.0.0/handlebars.js"></script>`
+- Templates:
+  - Add template by including it in `<script>` tag with a special type
+    - type is important because the templates are not javascript
+  - Templates are easy to grasp because they contain HTML and text, mixed with handlebars expressions.
+  - Expressions are wrapped in `{{}}` or `{{{}}}`
+    - Allow handlebars to use variables or execute helper functions
+  - Templates need to be compiled to javascript function before use
+  - Handlebars works with jQuery but doesn't require it
+- Expressions
+  - Any data inside `{{}}` will get HTML escaped
+    - Great for security
+    - `{{{}}}` to override
+  - Nested values supported
+- Context
+  - The object you're in when looking up properties
+- Helpers
+  - javascript functions we can call from templates
+  - added via registerHelper function in js
+- Block helpers
+  - Very powerful: allow reusing functionality, create large html blocks of html in reusable way.
+  - Also created via registerHelper, but with options in the callback.

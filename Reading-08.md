@@ -3,10 +3,12 @@
 - Structured Query Language
 - Query, manipulate, and transform data from a relational database
 - Data stored in 2-D tables
+
 Lesson 1: SELECT queries 101
 - SELECT column, another_column FROM myTable
 - Can only SELECT column names
 - SELECT * to select all
+
 Lesson 2: Queries with constraints
 - SELECT column FROM myTable WHERE condition
 - =, !=, <,<=, >, >=
@@ -16,6 +18,7 @@ Lesson 2: Queries with constraints
   - number exists in a list
 - NOT IN
   - number does not exist in a list
+
 Lesson 3: Queries with constraints part 2
 - String operations
 - = - string exact match

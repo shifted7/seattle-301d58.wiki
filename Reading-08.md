@@ -31,7 +31,7 @@ Lesson 4: Filtering and Sorting Query Results
 - SELECT DISTINCT - discards rows that have a duplicate column value
 - ORDER BY - each row is sorted alpha-numerically based on specified column's value
 - LIMIT and OFFSET - limits max number of rows to return, offsets number of rows to count from
-...
 
+Lesson 13: Inserting Rows
 - INSERT INTO myTable (col1, col2, col3 etc.) VALUES (val1, val2, val3 etc.)
 

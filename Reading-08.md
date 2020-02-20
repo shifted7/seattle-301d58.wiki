@@ -1,4 +1,4 @@
-#Reading 8: SQL
+# Reading 8: SQL
 ## SQL Bolt (Lessons 1-4, 13-18)
 - Structured Query Language
 - Query, manipulate, and transform data from a relational database

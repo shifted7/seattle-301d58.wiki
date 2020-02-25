@@ -1,0 +1,46 @@
+# Reading 09: Refactoring
+## Concepts of Functional Programming in Javascript
+- "Complexity is anything that makes software hard to understand or to modify." - John Outerhout
+- Functional programming concepts include immutability and pure function.
+  - Big advantages to build side-effect-free functions.
+  - Make systems easier to maintain.
+- What is functional programming?
+  - Paradigm (style of building structure and elements) that treats computation as the evaluation of mathematical functions and avoids changing-state and mutable data.
+- Pure functions
+  - Always return the same result if given same arguments (deterministic)
+    - Pass arguments into function parameters instead of using global vars.
+    - Does not read external files
+    - Does not use random number generation
+  - Does not cause any observable side effects
+    - Does not change global objects
+    - Mutability is discouraged
+  - Pure function benefits
+    - Code is easier to test. No need to mock anything or set up environment
+- Immutability
+  - Unchanging over time or unable to be changed
+  - Immutable data cannot change after it's created
+  - Create new objects for new values
+  - Use recursion to make variables immutable
+  - Use chaining to avoid changing inputs
+- Referential transparency
+  - Function consistently yields the same result for the same input
+  - pure functions + immutable data = referential transparency
+- Functions as first-class entities
+  - Idea is to treat functions as values and use them as data.
+  - Allows us to:
+    - Refer to functions from constants and variables
+    - Pass them as parameters to other functions
+    - Return them as results from other functions
+    - `const func = (a,b) => a + b;` means we can do this: `superfunc = (func, a, b) => f(a,b);`
+- Higher-order functions
+  - functions that either: takes one or more functions as arguments, or returns a function as a result.
+- Filter
+  - Uses callback to determine true or false, and creates result collection with elements for which the callback was true.
+  - Ex: filter array of integers to only return integers less than x.
+    - Imperative approach: uses result array, array.push(), returns result array
+    - Declarative approach: uses array.filter, this, and higher-order function
+- Map
+  - Transforms a collection by applying a function to all of its elements and building a new collection from the returned values
+  - Want to transform a given array into a new array.
+- Reduce
+

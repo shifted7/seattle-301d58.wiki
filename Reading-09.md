@@ -43,4 +43,22 @@
   - Transforms a collection by applying a function to all of its elements and building a new collection from the returned values
   - Want to transform a given array into a new array.
 - Reduce
+## Refactoring JavaScript for Performance and Readability
+- Good code lives in the middle ground between speed and comprehension.
+- Examples, based on real code:
+  Ex: URL shortener
+  - getLong function iterates through array, searching for a matching shortURL
+  - Two issues:
+    - Need to throw error if value not found
+    - Iterate over array every time, have to traverse an average of half the array
+  - Solution: hash function
+    - maps a key to a location in the hash table
+    - takes an average of O(1) time rather than O(n).
+  Ex: Generating random URLs
+  - functions that choose random predicates, objects, and create a URL.
+    - Can simplify to a function that chooses a random word three times and creates a URL.
+  - Strategies:
+    - Return early from functions
+    - Cache variables
+    - Check for web APIs before implementing your own functionality
 
